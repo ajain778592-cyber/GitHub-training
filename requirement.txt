@@ -1,0 +1,6 @@
+This is Chat application
+
+emoji
+Type option
+Colours
+vibrant
